@@ -63,7 +63,7 @@ app.post("/api/posts", (req, res) => {
   res.status(201).json(newPost);
 });
 
-// ✅ Task 2: Get All Posts
+// ✅ Task 2:  Get All Posts
 app.get("/api/posts", (req, res) => {
   try {
     const posts = readPosts();
